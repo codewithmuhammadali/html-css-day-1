@@ -4,20 +4,26 @@
 
 🌐 **HTML vs CSS for Beginners** — Day 1 of my daily web development learning journey.
 
+> This repo contains only what I studied on Day 1. Nothing advanced.
+
 ## 🧱 What I learned
 
-- 🟧 **HTML = Structure** — headings, text, images and buttons
-- 🎨 **CSS = Design** — color, font, spacing and layout
+- 🟧 **HTML = Structure** — it creates the content
+- 🎨 **CSS = Design** — it makes HTML beautiful
 - 🏷️ **Opening tag + Content + Closing tag = 1 HTML element**
+- 👀 **Content** is what people see
 - 🔖 A **tag** is an instruction inside `< >`
 - ✌️ Two types of tags: **paired** `<p> ... </p>` and **void** `<img>`, `<br>`
-- 👀 Content is what people actually see on the webpage
 
-## 💻 The code
+## 💻 My Day 1 code
+
+**index.html** — HTML creates the content:
 
 ```html
 <p>Hello!</p>
 ```
+
+**style.css** — CSS gives it style:
 
 ```css
 p {
@@ -26,11 +32,11 @@ p {
 }
 ```
 
+That is all. `color` changes the text color, and `font-size` changes the text size.
+
 ## 🚀 Live demo
 
 👉 https://codewithmuhammadali.github.io/html-css-day-1/
-
-Open `index.html` in a browser to see the result. The plain HTML text becomes colorful and professional after CSS is added.
 
 ## 👨‍💻 About me
 
@@ -38,4 +44,4 @@ I am **Muhammad Ali**, an aspiring AI Full Stack Developer and QALAM Trainee fro
 
 **Learning, Building & Growing Together** 🚀
 
-#HTML #CSS #WebDevelopment #LearnToCode #CodingForBeginners #FrontendDevelopment
+#HTML #CSS #WebDevelopment #LearnToCode #CodingForBeginners
